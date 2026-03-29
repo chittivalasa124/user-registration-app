@@ -1,0 +1,58 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.login-page {
+  width: 100%;
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: linear-gradient(145deg, #f5f7ff 0%, #eef2f7 100%);
+  box-sizing: border-box;
+}
+
+:host ::ng-deep p-card {
+  width: min(100%, 480px);
+  max-width: none;
+}
+
+:host ::ng-deep .login-card {
+  width: 100%;
+  margin: 0 !important;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.14);
+}
+
+:host ::ng-deep .login-card .p-card-body {
+  padding: 1.75rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-input {
+  width: 100%;
+}
+
+.login-btn {
+  width: 100%;
+}
+
+.signup-link {
+  margin-top: 4px;
+  text-align: center;
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}

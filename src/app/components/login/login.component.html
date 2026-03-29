@@ -1,0 +1,12 @@
+<div class="login-page">
+  <p-card header="Login" styleClass="login-card">
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()" class="login-form">
+      <input pInputText formControlName="email" placeholder="Email" class="form-input" />
+      <input type="password" pInputText formControlName="password" placeholder="Password" class="form-input" />
+
+      <button pButton type="submit" label="Login" class="login-btn"></button>
+
+      <a routerLink="/signup" class="signup-link">Create an account</a>
+    </form>
+  </p-card>
+</div>

@@ -1,0 +1,13 @@
+<div class="signup-page">
+  <p-card header="Create Account" styleClass="signup-card">
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" class="signup-form">
+      <input pInputText formControlName="name" placeholder="Name" class="form-input" />
+      <input pInputText formControlName="address" placeholder="Address" class="form-input" />
+      <input pInputText formControlName="phone" placeholder="Phone" class="form-input" />
+      <input pInputText formControlName="email" placeholder="Email" class="form-input" />
+      <input type="password" pInputText formControlName="password" placeholder="Password" class="form-input" />
+
+      <button pButton type="submit" label="Signup" class="signup-btn"></button>
+    </form>
+  </p-card>
+</div>

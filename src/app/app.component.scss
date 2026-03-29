@@ -1,0 +1,53 @@
+.app-toolbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button[mat-button] {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.toolbar-action {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.toolbar-action-left {
+  left: 12px;
+}
+
+.toolbar-action-right {
+  right: 12px;
+}
+
+.go-back-button {
+  background-color: #43a047;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 0 14px;
+}
+
+.go-back-button:hover {
+  background-color: #388e3c;
+}
+
+.logout-button {
+  background-color: #d32f2f;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 0 14px;
+}
+
+.logout-button:hover {
+  background-color: #b71c1c;
+}
+
+.toolbar-title {
+  text-align: center;
+  font-weight: 500;
+}
